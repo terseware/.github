@@ -44,8 +44,8 @@ Include `BREAKING CHANGE:` in the commit body for breaking changes.
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/ts.git
-cd ts
+git clone https://github.com/YOUR_USERNAME/platform.git
+cd platform
 
 # Install dependencies
 pnpm install
@@ -76,7 +76,7 @@ Use the feature request template. Describe:
 
 ## First Time?
 
-Look for issues labeled [`good first issue`](https://github.com/terseware/ts/labels/good%20first%20issue). These have clear descriptions and are scoped for newcomers.
+Look for issues labeled [`good first issue`](https://github.com/terseware/platform/labels/good%20first%20issue). These have clear descriptions and are scoped for newcomers.
 
 ## Questions?
 

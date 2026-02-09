@@ -5,7 +5,7 @@
 | Channel | Use for |
 |---------|---------|
 | [GitHub Discussions](https://github.com/orgs/terseware/discussions) | Questions, ideas, general help |
-| [GitHub Issues](https://github.com/terseware/ts/issues) | Bug reports and feature requests |
+| [GitHub Issues](https://github.com/terseware/platform/issues) | Bug reports and feature requests |
 | [Discord](https://discord.gg/terseware) | Real-time help and community chat |
 
 ## Before Asking

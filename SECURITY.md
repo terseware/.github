@@ -4,7 +4,7 @@
 
 **Do not open a public issue for security vulnerabilities.**
 
-Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/terseware/ts/security/advisories/new) or email **security@terseware.com**.
+Report vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/terseware/platform/security/advisories/new) or email **security@terseware.com**.
 
 ### What to include
 

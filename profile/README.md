@@ -8,9 +8,9 @@ Less code. More done.
 
 ## Projects
 
-| Package                                            | What it does                             |
-| -------------------------------------------------- | ---------------------------------------- |
-| [`@terseware/ts`](https://github.com/terseware/ts) | TypeScript libraries — the core monorepo |
+| Package                                                        | Description   |
+| -------------------------------------------------------------- | ------------- |
+| [`@terseware/platform`](https://github.com/terseware/platform) | Core Monorepo |
 
 ## Philosophy
 
